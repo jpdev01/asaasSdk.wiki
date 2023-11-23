@@ -1,6 +1,6 @@
 ```
 Transfer transfer = Transfer.pixAddressKeyCreator()
-                .setPixAddressKey("09414368965")
+                .setPixAddressKey("CHAVE")
                 .setValue(Money.create(new BigDecimal(0.01)))
                 .setDescription("teste")
                 .setPixAddressKeyType(PixAddressKeyType.CPF)
