@@ -1,4 +1,4 @@
-```
+```java
 PixQrCode qrCode = PixQrCode
                 .creator()
                 .setAddressKey("SUA_CHAVE_PIX")
