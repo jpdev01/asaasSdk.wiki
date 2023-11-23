@@ -1,4 +1,4 @@
-```
+```java
 BankAccountSetting bankAccountSetting = new BankAccountSetting()
                 .setBank(new BankSetting().setCode("085"))
                 .setAccountName("Paulo")
