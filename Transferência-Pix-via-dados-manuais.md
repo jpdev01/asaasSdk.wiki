@@ -9,7 +9,7 @@ BankAccountSetting bankAccountSetting = new BankAccountSetting()
                 .setAccount("10895")
                 .setAccountDigit("5")
                 .setBankAccountType(BankAccountType.CONTA_CORRENTE);
-        Transfer transfer = Transfer.pixManualCreator()
+Transfer transfer = Transfer.pixManualCreator()
                 .setBankAccount(bankAccountSetting)
                 .setValue(Money.create(new BigDecimal(1.01)))
                 .create();
