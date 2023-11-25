@@ -11,3 +11,11 @@ ResourceSet<Payment> paymentResourceSet = Payment.reader()
                 .setStatus(PaymentStatus.RECEIVED)
                 .read();
 ```
+ou por data de vencimento:
+```java
+Payment.reader()
+                .setStatus(PaymentStatus.RECEIVED)
+                .setStartPaymentDate(new Date())
+                .setFinishDueDate(new Date())
+                .read()
+```
