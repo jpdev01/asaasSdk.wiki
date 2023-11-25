@@ -13,7 +13,7 @@ ResourceSet<Payment> paymentResourceSet = Payment.reader()
 ```
 ou por data de vencimento:
 ```java
-Payment.reader()
+ResourceSet<Payment> paymentResourceSet = Payment.reader()
                 .setStatus(PaymentStatus.RECEIVED)
                 .setStartPaymentDate(new Date())
                 .setFinishDueDate(new Date())
